@@ -125,8 +125,8 @@ class SistemLaboratorium:
         print("\n--- Riwayat Log Aktivitas ---")
         if not self.log_aktivitas:
             print("Belum ada log aktivitas.")
-        for log in self.log_aktivitas:
-            print(log)
+        for nomor, log in enumerate(self.log_aktivitas, start=1):
+            print(f"{nomor}. {log}")
 
     # ==========================================
     # WILAYAH AKSYA (KELOLA MAHASISWA)
