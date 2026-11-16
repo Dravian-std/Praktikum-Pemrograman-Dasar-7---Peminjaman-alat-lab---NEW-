@@ -1,4 +1,10 @@
 kode_alat,nama_alat,kategori,kondisi,status_tersedia
 A01,Kamera DSLR,Multimedia,baik,True
 A02,Tripod,Multimedia,baik,True
+<<<<<<< HEAD
 A03,Kabel LAN,Jaringan,baik,True
+=======
+A03,Kabel LAN,Jaringan,baik,False
+J12,Mikrotik,Jaringan,baik,True
+A05,IC,elektronika,baik,True
+>>>>>>> 6bfaacd79720ab462b669958d1404a24d4fe4184

@@ -125,8 +125,8 @@ class SistemLaboratorium:
         print("\n--- Riwayat Log Aktivitas ---")
         if not self.log_aktivitas:
             print("Belum ada log aktivitas.")
-        for log in self.log_aktivitas:
-            print(log)
+        for nomor, log in enumerate(self.log_aktivitas, start=1):
+            print(f"{nomor}. {log}")
 
     # ==========================================
     # WILAYAH AKSYA (KELOLA MAHASISWA)
@@ -136,6 +136,7 @@ class SistemLaboratorium:
             self.daftar_mahasiswa[nim] = Mahasiswa(nim, nama, no_hp)
             print("Mahasiswa berhasil ditambahkan.")
             self.catat_log(f"Mahasiswa {nim} ({nama}) ditambahkan")
+            self.simpan_data()
         else:
             print("Gagal! NIM sudah terdaftar.")
 
@@ -145,6 +146,7 @@ class SistemLaboratorium:
             self.daftar_mahasiswa[nim].no_hp = no_hp_baru
             print("Data mahasiswa berhasil diperbarui.")
             self.catat_log(f"Data mahasiswa {nim} diperbarui")
+            self.simpan_data()
         else:
             print("Mahasiswa tidak ditemukan.")
 
@@ -156,6 +158,7 @@ class SistemLaboratorium:
                 del self.daftar_mahasiswa[nim]
                 print("Mahasiswa berhasil dihapus.")
                 self.catat_log(f"Mahasiswa {nim} dihapus")
+                self.simpan_data()
         else:
             print("Mahasiswa tidak ditemukan.")
 
@@ -282,6 +285,7 @@ class SistemLaboratorium:
         print(f"Transaksi {id_trx} berhasil dibuat untuk {mhs.nama}.")
         print(f"Batas pengembalian: {transaksi.batas_waktu}")
         self.catat_log(f"Transaksi {id_trx} dibuat oleh {nim}, {len(alat_dipinjam)} alat dipinjam")
+        self.simpan_data()
 
     def tampilkan_transaksi(self):
         print("--- Daftar Semua Transaksi ---")
@@ -310,9 +314,10 @@ class SistemLaboratorium:
         print(f"Status transaksi: {trx.status_transaksi}")
         self.catat_log(f"Alat {kode_alat} dikembalikan pada {trx.id_transaksi} (kondisi: {kondisi_baru}), status: {trx.status_transaksi}")
 
-        from datetime import date
         if date.today() > trx.batas_waktu:
             print(f"Catatan: pengembalian melewati batas waktu ({trx.batas_waktu}).")
+
+        self.simpan_data()
 
     def riwayat_peminjaman(self, nim):
         print(f"--- Riwayat Peminjaman NIM {nim} ---")

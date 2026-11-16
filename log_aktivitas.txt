@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 [2026-11-06 13:32:16] Mahasiswa M01 (Budi) ditambahkan
 [2026-11-06 13:32:16] Mahasiswa M02 (Siti) ditambahkan
 [2026-11-06 13:32:16] Alat A01 (Kamera DSLR) ditambahkan
@@ -5,3 +6,16 @@
 [2026-11-06 13:32:16] Alat A03 (Kabel LAN) ditambahkan
 [2026-11-06 17:59:31] Mahasiswa Hendra (C:\Users\LENOVO\AppData\Local\Programs\Python\Python314\python.exe d:/Praktikum-Pemrograman-Dasar-7---Peminjaman-alat-lab---NEW-/main.py) ditambahkan
 [2026-11-06 17:59:43] Mahasiswa 123 (Hendra) ditambahkan
+=======
+[2026-11-08 17:22:25] Mahasiswa M01 (Budi) ditambahkan
+[2026-11-08 17:22:25] Mahasiswa M02 (Siti) ditambahkan
+[2026-11-08 17:22:25] Alat A01 (Kamera DSLR) ditambahkan
+[2026-11-08 17:22:25] Alat A02 (Tripod) ditambahkan
+[2026-11-08 17:22:25] Alat A03 (Kabel LAN) ditambahkan
+[2026-11-08 17:22:43] Mahasiswa K3525048 (Amel) ditambahkan
+[2026-11-08 17:23:41] Alat J12 (Mikrotik) ditambahkan
+[2026-11-08 17:26:29] Transaksi TRX001 dibuat oleh K3525048, 2 alat dipinjam
+[2026-11-08 17:27:46] Alat J12 dikembalikan pada TRX001 (kondisi: baik), status: sebagian dikembalikan
+[2026-11-08 17:35:22] Mahasiswa K3525789 (Adit) ditambahkan
+[2026-11-13 19:56:52] Alat A05 (IC) ditambahkan
+>>>>>>> 6bfaacd79720ab462b669958d1404a24d4fe4184
